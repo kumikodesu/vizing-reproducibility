@@ -1,0 +1,7 @@
+/__pycache__/
+/cadical/
+/drat-trim/
+/drat-trim-check
+/my-results.jsonl
+/proofs/
+/sample.cnf
