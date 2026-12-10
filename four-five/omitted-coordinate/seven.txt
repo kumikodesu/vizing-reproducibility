@@ -1,0 +1,5 @@
+five-external-families 324632
+candidate-labeled 71025
+iso-representatives 35
+max-triples-covered 33
+feasible-labeled 0

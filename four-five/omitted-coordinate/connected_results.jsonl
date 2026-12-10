@@ -1,0 +1,6 @@
+{"id": "conn_12_5_2_1111111", "code": 20, "nvar": 4159, "nclauses": 18828, "verified": true, "wall": 0.468}
+{"id": "conn_11_5_2_11111111", "code": 20, "nvar": 2549, "nclauses": 11180, "verified": true, "wall": 0.53}
+{"id": "conn_11_5_2_2111111", "code": 20, "nvar": 2461, "nclauses": 10915, "verified": true, "wall": 0.305}
+{"id": "conn_11_5_2_221111", "code": 20, "nvar": 2417, "nclauses": 10778, "verified": true, "wall": 0.096}
+{"id": "conn_11_5_2_311111", "code": 20, "nvar": 2429, "nclauses": 10820, "verified": true, "wall": 0.087}
+{"id": "conn_12_4_3_1111111", "code": 20, "nvar": 2179, "nclauses": 8800, "verified": true, "wall": 0.359}
