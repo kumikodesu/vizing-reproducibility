@@ -14,6 +14,8 @@
 | [下载轻量复现包（约 27 KB）](downloads/vizing_4_4_repro.zip?raw=true) | 中文说明、生成代码与原始求解核验记录 |
 | [下载证书完整版（约 15 MB）](downloads/vizing_4_4_certificates.zip?raw=true) | 含全部 205 份经复核的精简 DRAT 证明，可直接回放 |
 | [四五漏层分支的说明与核验](four-five/omitted-coordinate/README.md) · [下载原始复现包（约 1 MB）](downloads/vizing_4_5_omitted_coordinate.zip?raw=true) | 6 组 CNF 与 DRAT 证书、哈希、逐项记录和独立枚举程序 |
+| [四五满投影证书与大阶边界](four-five/full-projection/README.md) | 六个复现包、958 份 DRAT 证书及组合归约 |
+| [一般参数下的投影限制](docs/projection-bounds.md) | 漏层筹码抽样、配对加强及单点行的双侧条件 |
 
 ## 双四情形：$\gamma(G\square H)\ge16$
 
@@ -38,7 +40,7 @@ python3 verify_supplied.py --checker ./drat-trim-check
 ## 支配数为 4 和 5 的部分结果
 
 - **漏层分支已排除。** 可先将反例归约到两个因子均连通。空层会迫使另一侧各行选点，以每行超过一个的选点数作为整数权重，可对闭邻域的权重建立下界。[四五漏层分支的复现材料](four-five/omitted-coordinate/README.md)覆盖归约中的 6 个有限配置，附有 DRAT 证书，其中一个配置还有独立的直接枚举。
-- **两图的阶数均至少为 17 时，已排除反例。** 两侧均不漏层意味着每个因子的阶数都在 17 到 19 之间。研究汇总记载该区间的 34 种占位模式均有通过回放的不可满足证书。该区间的证书另属满投影分支，当前仓库提供的是漏层分支的证书。
-- **尚待解决的范围**是两侧均不漏层，且至少一个因子的阶数至多为 16。
+- **至少一个因子有 17 个或更多顶点时，已排除反例。** 分别处理 12–16 阶与 17 阶、17×17，以及含更大因子的情形；小于 12 阶调用已有特例。见[大阶边界的证明与复现范围](four-five/full-projection/README.md)。
+- **尚待解决的范围**是两侧均满投影，且两因子都为 12–16 阶；16×16 已用独立证书排除。
 
 另有一项不依赖计算的图族定理。若一个因子是无环元拟阵的基的交图，则 Vizing 不等式对任意有限的另一因子成立。
